@@ -2407,7 +2407,7 @@ body[data-theme="sepia"] :is(.hljs-tag .hljs-name, .hljs-name.tag, .hljs-tag) { 
 .sync-field .setting-input { flex: 1; min-width: 0; }
 .setting-row .setting-hint a { color: var(--accent-text); }
 </style>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.9.0/build/styles/atom-one-dark.min.css"></head>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.9.0/build/styles/atom-one-dark.min.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11.9.0/build/styles/atom-one-dark.min.css"></head>
 <body data-theme="midnight">
 <script>
   // Apply saved settings immediately to prevent FOUC
@@ -2441,7 +2441,7 @@ body[data-theme="sepia"] :is(.hljs-tag .hljs-name, .hljs-name.tag, .hljs-tag) { 
 
 <div class="app">
   <!-- TOPBAR -->
-  <header class="topbar" role="banner">
+  <header class="topbar" role="banner" data-protonpass-form="">
     <button class="icon-btn" id="toggleSidebar" type="button" title="Toggle sidebar (S)" aria-label="Toggle sidebar" aria-controls="sidebar" aria-expanded="true">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"></rect><line x1="9" y1="3" x2="9" y2="21"></line></svg>
     </button>
@@ -2519,7 +2519,7 @@ body[data-theme="sepia"] :is(.hljs-tag .hljs-name, .hljs-name.tag, .hljs-tag) { 
     <span class="status-item optional"><span id="statusReading">2 min read</span></span>
     <span class="status-item"><span id="statusProgress">0%</span>&nbsp;read</span>
     <span class="status-item right"><span id="statusNet" class="net-online">Online</span></span>
-    <span class="status-item optional" id="statusVisitedWrap" style="display: none;"><span id="statusLastVisited"></span></span>
+    <span class="status-item optional" id="statusVisitedWrap" style=""><span id="statusLastVisited">Last visited just now</span></span>
     <span class="status-item optional" id="statusLangWrap"><span id="statusLang">LTR</span></span>
     <button class="status-btn" id="openShortcutsBtn" type="button" title="Keyboard shortcuts (?)" aria-label="Keyboard shortcuts"><kbd>?</kbd><span class="status-btn-label">Shortcuts</span></button>
   </footer>
@@ -2562,7 +2562,7 @@ body[data-theme="sepia"] :is(.hljs-tag .hljs-name, .hljs-name.tag, .hljs-tag) { 
         <input type="text" class="setting-input" id="docDesc" placeholder="Short description" aria-label="Short description" style="margin-bottom: 8px;">
         <div style="display: flex; gap: 8px;">
           <input type="text" class="setting-input" id="docVersion" placeholder="Version" aria-label="Version" style="flex: 1;">
-          <input type="text" class="setting-input emoji-anchor" id="docIcon" placeholder="Icon" aria-label="Icon" style="max-width: 80px;" autocomplete="off"><button type="button" class="emoji-btn" title="Pick an emoji" aria-label="Pick an emoji">🙂</button>
+          <input type="text" class="setting-input emoji-anchor" id="docIcon" placeholder="Icon" aria-label="Icon" style="max-width: 80px;" autocomplete="off"><button type="button" class="emoji-btn" title="Pick an emoji" aria-label="Pick an emoji">🙂</button><button type="button" class="emoji-btn" title="Pick an emoji" aria-label="Pick an emoji">🙂</button>
         </div>
         <input type="text" class="setting-input" id="docAuthor" placeholder="Author (optional)" aria-label="Author" style="margin-top: 8px;">
         <div class="setting-hint">Appears in the top bar, page title, exports, and loading screen. Updates live.</div>
@@ -2703,7 +2703,7 @@ body[data-theme="sepia"] :is(.hljs-tag .hljs-name, .hljs-name.tag, .hljs-tag) { 
         </div>
         <label class="setting-check"><input type="checkbox" id="compressToggle" checked=""> Compress large images on upload (recommended)</label>
         <label class="setting-check"><input type="checkbox" id="autoPatternToggle" checked=""> Auto-pattern while typing: 12/1/01 → Date(12/1/01), 13:00 → Time(13:00), curl line → executable block</label>
-        <div class="setting-hint" id="storageStats">Docs: 97 KB in localStorage · Media: 0 files (0 B) in IndexedDB · Snapshots: 0/15</div>
+        <div class="setting-hint" id="storageStats">Docs: 97 KB in localStorage · Media: 0 files (0 B) in IndexedDB · Snapshots: 3/15</div>
         <div class="setting-hint">Pages &amp; settings live in localStorage; uploaded media lives in IndexedDB (much bigger). Snapshots keep the last 15 states.</div>
       </div>
     </div>
@@ -2750,7 +2750,7 @@ body[data-theme="sepia"] :is(.hljs-tag .hljs-name, .hljs-name.tag, .hljs-tag) { 
     <button class="icon-btn" id="closeEditor" type="button" aria-label="Close editor" title="Close editor (Esc)">✕</button>
     <button class="tb-btn" id="tbShowToolbar" type="button" title="Show formatting toolbar" aria-label="Show formatting toolbar">▴</button>
     <div class="editor-fields">
-      <input type="text" class="editor-title-input emoji-anchor" id="editorIcon" placeholder="icon" aria-label="Page icon" value="📄" autocomplete="off"><button type="button" class="emoji-btn" title="Pick an emoji" aria-label="Pick an emoji">🙂</button>
+      <input type="text" class="editor-title-input emoji-anchor" id="editorIcon" placeholder="icon" aria-label="Page icon" value="📄" autocomplete="off"><button type="button" class="emoji-btn" title="Pick an emoji" aria-label="Pick an emoji">🙂</button><button type="button" class="emoji-btn" title="Pick an emoji" aria-label="Pick an emoji">🙂</button>
       <input type="text" class="editor-title-input" id="editorTitle" placeholder="Page title…" aria-label="Page title">
       <input type="text" class="editor-title-input" id="editorSection" placeholder="Section" aria-label="Section" list="sectionList" autocomplete="off">
       <datalist id="sectionList"></datalist>
@@ -2911,7 +2911,7 @@ Write **markdown** here…"></textarea>
       </div>
       <div class="setting-row">
         <div class="setting-label"><label for="newDocIcon">Icon (emoji)</label></div>
-        <span class="emoji-wrap"><input type="text" class="setting-input emoji-anchor" id="newDocIcon" placeholder="📚" value="📚" style="max-width: 80px;" autocomplete="off"><button type="button" class="emoji-btn" title="Pick an emoji" aria-label="Pick an emoji">🙂</button></span>
+        <span class="emoji-wrap"><span class="emoji-wrap"><input type="text" class="setting-input emoji-anchor" id="newDocIcon" placeholder="📚" value="📚" style="max-width: 80px;" autocomplete="off"><button type="button" class="emoji-btn" title="Pick an emoji" aria-label="Pick an emoji">🙂</button></span><button type="button" class="emoji-btn" title="Pick an emoji" aria-label="Pick an emoji">🙂</button></span>
       </div>
       <div class="btn-row modal-actions">
         <button class="btn" id="cancelNewDoc" type="button">Cancel</button>
@@ -2936,14 +2936,14 @@ Write **markdown** here…"></textarea>
 <div class="modal-overlay" id="confirmModal" role="dialog" aria-modal="true" aria-labelledby="confirmTitle" aria-describedby="confirmMessage">
   <div class="modal modal-sm">
     <div class="modal-header">
-      <span class="modal-title" id="confirmTitle">Are you sure?</span>
+      <span class="modal-title" id="confirmTitle">Apply the updated documentation?</span>
       <button class="icon-btn" id="confirmX" type="button" aria-label="Close" title="Close (Esc)">✕</button>
     </div>
     <div class="modal-body">
-      <p class="confirm-message" id="confirmMessage"></p>
+      <p class="confirm-message" id="confirmMessage">A newer version is available on GitHub (20 pages). It replaces the current pages. Your current state is snapshotted first.</p>
       <div class="btn-row modal-actions">
         <button class="btn" id="confirmCancel" type="button">Cancel</button>
-        <button class="btn btn-primary" id="confirmOk" type="button">Confirm</button>
+        <button class="btn btn-primary" id="confirmOk" type="button">Apply update</button>
       </div>
     </div>
   </div>
@@ -9720,7 +9720,7 @@ window.__LUMEN_DEFAULT_SETTINGS__ = {
   "dir": "ltr",
   "density": "comfortable",
   "viewMode": false,
-  "accent": "",
+  "accent": "#1c71d8",
   "customCss": "",
   "compressImages": true,
   "dateOrder": "auto",
@@ -9757,4 +9757,4 @@ window.addEventListener('DOMContentLoaded', async () => {
 
 
 
-</body></html>
+<protonpass-root-d534 data-protonpass-role="root" data-protonpass-theme="os"></protonpass-root-d534></body></html>
